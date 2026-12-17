@@ -1,8 +1,11 @@
 package com.study.DesignPatten._02_structural_patterns._06_adapter._01_before;
 
 public class Account {
+
     private String name;
+
     private String password;
+
     private String email;
 
     public String getName() {
@@ -28,4 +31,5 @@ public class Account {
     public void setEmail(String email) {
         this.email = email;
     }
+
 }

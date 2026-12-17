@@ -1,9 +1,7 @@
 package com.study.DesignPatten._02_structural_patterns._06_adapter._02_after;
 
-import com.study.DesignPatten._02_structural_patterns._06_adapter._02_after.security.UserDetails;
-import com.study.DesignPatten._02_structural_patterns._06_adapter._02_after.security.UserDetailsService;
+public class AccountService {
 
-public class AccountService implements UserDetailsService {
     public Account findAccountByUsername(String username) {
         Account account = new Account();
         account.setName(username);
@@ -20,8 +18,4 @@ public class AccountService implements UserDetailsService {
 
     }
 
-    @Override
-    public UserDetails loadUser(String username) {
-        return findAccountByUsername(username);
-    }
 }

@@ -3,10 +3,16 @@ package com.study.DesignPatten._03_behavioral_patterns._15_interpreter._01_befor
 import java.util.Stack;
 
 public class PostfixNotation {
+
     private final String expression;
 
     public PostfixNotation(String expression) {
         this.expression = expression;
+    }
+
+    public static void main(String[] args) {
+        PostfixNotation postfixNotation = new PostfixNotation("123+-");
+        postfixNotation.calculate();
     }
 
     private void calculate() {
@@ -26,11 +32,7 @@ public class PostfixNotation {
                     numbers.push(Integer.parseInt(c + ""));
             }
         }
-        System.out.println(numbers.pop());
-    }
 
-    public static void main(String[] args) {
-        PostfixNotation postfixNotation = new PostfixNotation("123+-");
-        postfixNotation.calculate();
+        System.out.println(numbers.pop());
     }
 }

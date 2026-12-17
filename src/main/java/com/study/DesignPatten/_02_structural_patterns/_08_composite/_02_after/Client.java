@@ -1,5 +1,6 @@
 package com.study.DesignPatten._02_structural_patterns._08_composite._02_after;
 
+
 public class Client {
 
     public static void main(String[] args) {
@@ -19,13 +20,5 @@ public class Client {
         System.out.println(component.getPrice());
     }
 
-//    private void printPrice(Item item) {
-//        System.out.println(item.getPrice());
-//    }
-//
-//    private void printPrice(Bag bag) {
-//        int sum = bag.getItems().stream().mapToInt(Item::getPrice).sum();
-//        System.out.println(sum);
-//    }
 
 }

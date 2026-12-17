@@ -2,9 +2,12 @@ package com.study.DesignPatten._02_structural_patterns._06_adapter._02_after;
 
 import com.study.DesignPatten._02_structural_patterns._06_adapter._02_after.security.UserDetails;
 
-public class Account implements UserDetails {
+public class Account {
+
     private String name;
+
     private String password;
+
     private String email;
 
     public String getName() {
@@ -15,13 +18,8 @@ public class Account implements UserDetails {
         this.name = name;
     }
 
-    @Override
-    public String getUsername() {
-        return this.name;
-    }
-
     public String getPassword() {
-        return this.password;
+        return password;
     }
 
     public void setPassword(String password) {
@@ -35,4 +33,5 @@ public class Account implements UserDetails {
     public void setEmail(String email) {
         this.email = email;
     }
+
 }
