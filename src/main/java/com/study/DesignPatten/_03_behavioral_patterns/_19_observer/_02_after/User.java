@@ -1,6 +1,5 @@
 package com.study.DesignPatten._03_behavioral_patterns._19_observer._02_after;
 
-// ConcreteOserver
 public class User implements Subscriber {
 
     private String name;

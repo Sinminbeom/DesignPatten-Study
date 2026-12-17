@@ -2,6 +2,7 @@ package com.study.DesignPatten._02_structural_patterns._08_composite._02_after;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.IntStream;
 
 public class Bag implements Component {
 
@@ -17,6 +18,6 @@ public class Bag implements Component {
 
     @Override
     public int getPrice() {
-        return components.stream().mapToInt(c -> c.getPrice()).sum();
+        return components.stream().mapToInt(Component::getPrice).sum();
     }
 }

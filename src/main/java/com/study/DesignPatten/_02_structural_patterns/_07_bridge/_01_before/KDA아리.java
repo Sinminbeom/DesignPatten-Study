@@ -27,4 +27,8 @@ public class KDA아리 implements Champion {
         System.out.println("KDA 아리 R");
     }
 
+    @Override
+    public String getName() {
+        return null;
+    }
 }

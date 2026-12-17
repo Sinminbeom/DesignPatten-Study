@@ -1,11 +1,13 @@
 package com.study.DesignPatten._03_behavioral_patterns._19_observer._02_after;
 
+import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
 public class ChatServer {
+
     private Map<String, List<Subscriber>> subscribers = new HashMap<>();
 
     public void register(String subject, Subscriber subscriber) {
@@ -30,4 +32,5 @@ public class ChatServer {
             this.subscribers.get(subject).forEach(s -> s.handleMessage(userMessage));
         }
     }
+
 }

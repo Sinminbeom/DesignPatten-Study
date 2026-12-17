@@ -1,6 +1,7 @@
 package com.study.DesignPatten._02_structural_patterns._06_adapter._01_before;
 
 public class AccountService {
+
     public Account findAccountByUsername(String username) {
         Account account = new Account();
         account.setName(username);
@@ -16,4 +17,5 @@ public class AccountService {
     public void updateAccount(Account account) {
 
     }
+
 }

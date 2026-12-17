@@ -1,6 +1,5 @@
 package com.study.DesignPatten._02_structural_patterns._06_adapter._02_after;
 
-import com.study.DesignPatten._02_structural_patterns._06_adapter._02_after.Account;
 import com.study.DesignPatten._02_structural_patterns._06_adapter._02_after.security.UserDetails;
 
 public class AccountUserDetails implements UserDetails {
@@ -13,11 +12,11 @@ public class AccountUserDetails implements UserDetails {
 
     @Override
     public String getUsername() {
-        return this.account.getName();
+        return account.getName();
     }
 
     @Override
     public String getPassword() {
-        return this.account.getPassword();
+        return account.getPassword();
     }
 }

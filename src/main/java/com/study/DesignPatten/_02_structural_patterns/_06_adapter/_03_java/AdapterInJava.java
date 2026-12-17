@@ -4,11 +4,12 @@ import java.io.*;
 import java.util.*;
 
 public class AdapterInJava {
+
     public static void main(String[] args) {
         // collections
-        List<String> list = Arrays.asList("a", "b", "c");
-        Enumeration<String> enumeration = Collections.enumeration(list);
-        ArrayList<String> list1 = Collections.list(enumeration);
+        List<String> strings = Arrays.asList("a", "b", "c");
+        Enumeration<String> enumeration = Collections.enumeration(strings);
+        ArrayList<String> list = Collections.list(enumeration);
 
         // io
         try(InputStream is = new FileInputStream("input.txt");
@@ -20,6 +21,5 @@ public class AdapterInJava {
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
-
     }
 }

@@ -27,4 +27,8 @@ public class PoolParty아리 implements Champion {
         System.out.println("PoolParty R");
     }
 
+    @Override
+    public String getName() {
+        return null;
+    }
 }
